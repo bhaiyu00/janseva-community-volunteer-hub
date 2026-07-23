@@ -1,0 +1,6 @@
+{
+  "name": "JanSeva - Community Operations & Volunteer Hub",
+  "description": "Comprehensive community management portal with role-based access, volunteer coordination, legal and medical directories, attendance, inventory, forums, live chat, and analytics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
